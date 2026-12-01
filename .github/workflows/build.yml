@@ -2,7 +2,7 @@ name: Build and deploy feed
 
 on:
   schedule:
-    - cron: "17 6 * * *"   # daily at 06:17 UTC
+    - cron: "0 3 * * *"    # daily at 03:00 UTC (10 PM ET / 7 PM PT)
   workflow_dispatch:        # allow manual runs
   push:
     branches: [main]

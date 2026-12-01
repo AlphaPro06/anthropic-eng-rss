@@ -172,5 +172,6 @@
       "title": "Confidential Inference via Trusted Virtual Machines",
       "date_published": "2025-06-18T00:00:00+00:00"
     }
-  ]
+  ],
+  "feed_url": "https://AlphaPro06.github.io/anthropic-eng-rss/feed.json"
 }

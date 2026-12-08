@@ -1,5 +1,10 @@
 [
   {
+    "url": "https://www.anthropic.com/research/social-science-rct",
+    "title": "Can coding agents accelerate social science?",
+    "date": "2026-12-07T00:00:00+00:00"
+  },
+  {
     "url": "https://www.anthropic.com/research/2026-midterms",
     "title": "Looking back on the 2026 midterms",
     "date": "2026-12-03T00:00:00+00:00"
@@ -18,11 +23,6 @@
     "url": "https://www.anthropic.com/research/finding-logic-bugs",
     "title": "Finding logic bugs without general-purpose bug oracles",
     "date": "2026-12-02T00:00:00+00:00"
-  },
-  {
-    "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
-    "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
-    "date": "2026-11-30T00:00:00+00:00"
   },
   {
     "url": "https://www.anthropic.com/research/migrating-api-to-rust",

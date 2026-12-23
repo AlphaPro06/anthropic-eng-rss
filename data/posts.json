@@ -1,13 +1,18 @@
 [
   {
+    "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+    "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+    "date": "2026-12-22T00:00:00+00:00"
+  },
+  {
+    "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+    "title": "OSS Scanner: Early results and updates",
+    "date": "2026-12-22T00:00:00+00:00"
+  },
+  {
     "url": "https://www.anthropic.com/research/ai-changing-ai-research",
     "title": "How AI is changing AI research",
     "date": "2026-12-21T00:00:00+00:00"
-  },
-  {
-    "url": "https://www.anthropic.com/research/progress-on-flashprove",
-    "title": "Progress on FlashProve: New features and improved efficiency",
-    "date": "2026-12-17T00:00:00+00:00"
   },
   {
     "url": "https://www.anthropic.com/research/migrating-api-to-rust",
